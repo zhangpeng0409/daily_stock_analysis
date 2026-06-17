@@ -51,7 +51,6 @@ router.include_router(
 
 router.include_router(
     history.router,
-    prefix="/history",
     tags=["History"]
 )
 
@@ -93,7 +92,7 @@ router.include_router(
 
 router.include_router(
     decision_signals.router,
-    prefix="/decision-signals",
+    # prefix="/decision-signals",
     tags=["DecisionSignals"]
 )
 
